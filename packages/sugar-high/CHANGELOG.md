@@ -1,5 +1,11 @@
 # sugar-high
 
+## 2.9.2
+
+### Patch Changes
+
+- dc3f8a9: Keep `#` inside a word out of Shell, Dockerfile, and YAML comments, such as `${path##*/}` and `https://example.com/#top`, so the rest of the line keeps its highlighting.
+
 ## 2.9.1
 
 ### Patch Changes
